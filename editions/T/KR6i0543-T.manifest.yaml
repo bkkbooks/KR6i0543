@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0543/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0543/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說出生菩提心經
+  identifiers:
+    krp: KR6i0543
+    cbeta: T17n0837
+    cbeta_old_id: T17n0837
+    authorityid: CA0000497
+    json_key: T0837
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0837.xml
+    old_id: T17n0837
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0543_000-T.yaml, hash: 'sha256:7a4b0b21bfb536ad0da9753f83ff20483f9e0117d349efe0f789db41b96a89b8'}
+  - {seq: 1, filename: KR6i0543_001-T.yaml, hash: 'sha256:09c0835ff85c2278b70c1751f7e7bcf225d4fad13095806e9b5735c087126ab2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0543_000-T.markers.yaml, hash: 'sha256:4b58146fe95aa6c83e784b1ad53377926d2af838872864d43425de87d2faf4d9'}
+  - {seq: 1, role: markers, filename: assets/KR6i0543_001-T.markers.yaml, hash: 'sha256:62df0971804354978aacaa313b3a2e13598339328a3d6d56ceb7ef5f30085c1d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0543_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5270
+  label: 佛說出生菩提心經一卷
+  type: juan
+  level: 1
+hash: sha256:122e481c732699bccc7b347d9a53bbb92dee9e08657aecbafe0c918d242a770e
