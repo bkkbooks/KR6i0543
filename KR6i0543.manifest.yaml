@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0543_000.yaml, hash: 'sha256:7a4b0b21bfb536ad0da9753f83ff20483f9e0117d349efe0f789db41b96a89b8'}
-  - {seq: 1, filename: KR6i0543_001.yaml, hash: 'sha256:cdc1c76769e78d2a822e8a6e7fa11d508821831c917ef3ca205314142e6b314d'}
+  - {seq: 1, filename: KR6i0543_001.yaml, hash: 'sha256:09c0835ff85c2278b70c1751f7e7bcf225d4fad13095806e9b5735c087126ab2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0543_001.markers.yaml, hash: 'sha256:c058a88592643421aa4405b218d5998ebc23adc510ff70bbe1f5eb27beff71d4'}
+  - {seq: 0, role: markers, filename: assets/KR6i0543_000.markers.yaml, hash: 'sha256:3852a1b4cc7ace13e9d20bc0c9a6d3e18d0f738da91a075b0b643beb7d9f79af'}
+  - {seq: 1, role: markers, filename: assets/KR6i0543_001.markers.yaml, hash: 'sha256:64ac966d5bec4f79e64c4635eec20ccc8e54724ca4337618da4b51526be6ab97'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說出生菩提心經一卷
   type: juan
   level: 1
-hash: sha256:083d22b93a846d1e6ac718eb274f5c1ba475e145e673edd9dc117600c062e9d0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a3ed5a5bfd4d12dd26f9826de755f51bd43e9502c132b68ba49a4ad13df0b131
