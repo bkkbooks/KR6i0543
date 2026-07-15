@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0543/v1
 canonical_location: https://kanripo.org/bkk/KR6i0543/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說出生菩提心經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0543_000.yaml, hash: 'sha256:7a4b0b21bfb536ad0da9753f83ff20483f9e0117d349efe0f789db41b96a89b8'}
-  - {seq: 1, filename: KR6i0543_001.yaml, hash: 'sha256:09c0835ff85c2278b70c1751f7e7bcf225d4fad13095806e9b5735c087126ab2'}
+  - {seq: 1, filename: KR6i0543_001.yaml, hash: 'sha256:e9cd32f1cda2c1ec1a66d076edbd28411ff599b7fc4b26a92adcc0fe9951a1eb'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0543_000.markers.yaml, hash: 'sha256:3852a1b4cc7ace13e9d20bc0c9a6d3e18d0f738da91a075b0b643beb7d9f79af'}
-  - {seq: 1, role: markers, filename: assets/KR6i0543_001.markers.yaml, hash: 'sha256:64ac966d5bec4f79e64c4635eec20ccc8e54724ca4337618da4b51526be6ab97'}
+  - {seq: 1, role: markers, filename: assets/KR6i0543_001.markers.yaml, hash: 'sha256:9938c70e740ea33935b87f699d29e3835f93c7b36b4d2d3095c05bff38fb3d31'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛說出生菩提心經一卷
   type: juan
   level: 1
-hash: sha256:a3ed5a5bfd4d12dd26f9826de755f51bd43e9502c132b68ba49a4ad13df0b131
+hash: sha256:4e4c1b9c7a3795c31f833359bfab40b648716513c8aae1ca447a8fa3d6b30361
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
